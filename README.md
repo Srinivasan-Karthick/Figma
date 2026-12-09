@@ -35,9 +35,31 @@ Select the specific frame while generating code using Anima plugin.
 
 ## CODE:
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TechFest 2027</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav><a href="index.html">TechFest 2027</a></nav>
+  <main>
+    <h1>TechFest 2027</h1>
+    <p>A day of coding, design and project contests.</p>
+    <p><strong>Date:</strong> 15 February 2027<br><strong>Venue:</strong> College Auditorium</p>
+    <a class="btn" href="register.html">Register now</a>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
 
 ## OUTPUT:
 
+![alt text](<Screenshot (20).png>)
+
+![alt text](image.png)
 
 ## RESULT:
 The program to design, develop and deploy a web application for event registration using Figma UI tool is completed successfully.

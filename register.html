@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav><a href="index.html">TechFest 2027</a></nav>
+  <main>
+    <h1>Register</h1>
+    <form action="success.html">
+      <label>Name <input id="name" type="text" required></label>
+      <label>Email <input type="email" required></label>
+      <label>Phone <input type="tel" pattern="[0-9]{10}" title="Enter 10 digits" required></label>
+      <label>College <input type="text" required></label>
+      <label>Department <input type="text" required></label>
+      <label>Event
+        <select required>
+          <option value="">Choose an event</option>
+          <option>Coding contest</option>
+          <option>UI design</option>
+          <option>Project expo</option>
+        </select>
+      </label>
+      <button class="btn" type="submit">Register</button>
+    </form>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
